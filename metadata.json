@@ -1,0 +1,13 @@
+{
+  "name": "Shadow Pulse: Ninja Ascension",
+  "description": "A high-octane 2D action-platformer featuring a ninja with progressive abilities, epic boss fights, and a dark story of clan betrayal.",
+  "requestFramePermissions": [
+    "audio"
+  ],
+  "majorCapabilities": [
+    "gaming",
+    "physics-engine",
+    "collision-detection",
+    "progression-system"
+  ]
+}
